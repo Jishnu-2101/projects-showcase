@@ -6,9 +6,11 @@ JavaScript · p5.js · p5.sound
 
 Guide a character through a winter landscape, collecting presents and jumping over gaps. Reach the flag before you run out of lives.
 
-## Try it
+## Controls
 
 Use the left and right arrow keys to move and the up arrow to jump. Avoid the moving enemies, collect presents and reach the flag. Press Space to restart.
+
+Best on desktop with a keyboard.
 
 ## Architecture
 

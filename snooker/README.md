@@ -6,9 +6,11 @@ JavaScript · p5.js · Matter.js
 
 Line up a shot, set the power and watch how the balls scatter. I built four table layouts to make it easy to compare how the same shot plays out from different starting positions.
 
-## Try it
+## Controls
 
 Choose Play Game. Click inside the semicircle on the left to place the white ball. Move the mouse to aim, click to lock, then hold and release Space to shoot. Press 1–4 to switch layouts.
+
+Best on desktop with a keyboard.
 
 ## Architecture
 
